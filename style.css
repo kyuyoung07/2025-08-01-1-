@@ -1,0 +1,19 @@
+.main{
+    display: flex;
+    justify-content: space-between;
+}
+
+.sub{
+    display: flex;
+}
+
+.box{
+    width: 100px;
+    height: 100px;
+    color: white;
+    background-color: black;
+}
+
+.margin{
+    margin-right: 5px;
+}
